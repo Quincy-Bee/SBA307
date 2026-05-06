@@ -1,0 +1,165 @@
+h1 {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mkLogo {
+  width: 200px;
+  cursor: pointer;
+  transition: transform 0.6s ease;
+  opacity: 0.3s ease;
+}
+
+.mkLogo:hover {
+  opacity: 0.7;
+  transform: scale(1.08) rotate(360deg);
+
+}
+
+.container {
+  display: flex;
+}
+
+.left,
+.right {
+  width: 50%;
+
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black;
+}
+
+.navbar {
+  background: #000000;
+  border-bottom: 2px solid red;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: rgb(255, 0, 0);
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #1a1a1a;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 160px;
+
+  /* hidden */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+}
+
+/* show on hover */
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu li a {
+  padding: 10px 15px;
+}
+
+.fourMoreDays {
+  font-style: helvetica;
+  font-weight: 200;
+  color: rgb(189, 0, 0);
+  text-shadow: 10px 5px 5px rgb(1, 1, 1);
+}
+
+.textunderTrailer {
+  display: block;
+  font-style: helvetica;
+  font-size: 14px;
+  font-weight: 100;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  border-bottom: 2px solid red;
+  background: radial-gradient(black, rgb(85, 39, 39))
+}
+
+.flexVideo {
+  display: flex;
+  /* Changed from inline-flex for better layout control */
+  flex-wrap: wrap;
+  /* Allows items to move to the next "row" */
+  justify-content: center;
+  gap: 40px;
+}
+
+.movieTickets {
+  display: block;
+  margin: 0 auto;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  font-size: 12px;
+  font: helvetica;
+  background-color: black;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.movieTickets:hover {
+  opacity: 0.5;
+  /* Lower opacity on hover */
+}
+
+a:link {
+  color: rgb(255, 0, 0);
+}
+
+a:visited {
+  color: rgb(255, 255, 255);
+}
+
+a:hover {
+  color: red;
+}
+
+a:active {
+  color: rgb(153, 43, 22);
+}
+
+.funnyGifs {
+  display: block;
+  margin: 0 auto;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  font-size: 12px;
+  font: helvetica;
+  background-color: black;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 20px;
+
+}
